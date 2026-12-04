@@ -8,3 +8,35 @@ __pycache__/
 input/
 outputs/
 splited_music/
+
+# Local data and captures
+*.log
+*.bak
+*.tmp
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.img
+*.bin
+*.iso
+*.pcap
+*.pcapng
+
+# Local secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
